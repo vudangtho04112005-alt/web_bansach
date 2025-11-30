@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chi tiết sản phẩm - BookStore</title>
+    <link rel="stylesheet" href="css/style.css" />
+    
+    <script src="js/api.js" defer></script>
+    
+    <script src="js/index.js" defer></script>
+    
+    <script src="js/product.js" defer></script>
+    
+    <script src="js/debug_product.js" defer></script>
+</head>
+<body>
+<header>
+    <div class="logo">BookStore</div>
+
+    <nav>
+        <div class="dropdown">
+            <a class="drop-btn">Tài khoản ▾</a>
+            <div class="dropdown-menu">
+                <a href="index.html">Trang chủ</a>
+                <a href="product.html">Sản phẩm</a>
+                <a href="cart.html">Giỏ hàng</a>
+                <a href="purchased.html">Sản phẩm đã mua</a>
+                <a href="renting.html">Sách đang thuê</a>
+                <a href="history.html">Lịch sử giao dịch</a>
+                <a href="login.html">Đăng nhập</a>
+            </div>
+        </div>
+    </nav>
+</header>
+
+    <main class="product-detail-page">
+        <section class="product-detail" id="productDetail">
+            <div class="product-detail-image">
+                <img src="assets/abc.png" alt="Sản phẩm" id="productImage" />
+            </div>
+            <div class="product-detail-info">
+                <h1 id="productTitle">Đang tải tên sách...</h1>
+                <p class="product-detail-category" id="productCategory">-</p>
+                <p class="product-detail-price" id="productPrice">0đ</p>
+                
+                <div class="product-detail-meta">
+                    <p><strong>Năm xuất bản:</strong> <span id="productYear">-</span></p>
+                    <p><strong>Tác giả:</strong> <span id="productAuthor">-</span></p>
+                    <p><strong>Nhà xuất bản:</strong> <span id="productPublisher">-</span></p>
+                </div>
+                
+                <p class="product-detail-desc" id="productDescription">
+                    Đang tải mô tả...
+                </p>
+
+                <div class="product-detail-actions">
+                    <button id="addToCartBtn">Thêm vào giỏ hàng</button>
+                    <button id="rentBookBtn" class="secondary">Thuê sách</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        © 2025 BookStore - All Rights Reserved
+    </footer>
+</body>
+</html>

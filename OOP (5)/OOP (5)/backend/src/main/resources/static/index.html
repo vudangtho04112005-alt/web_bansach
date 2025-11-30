@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trang chủ - BookStore</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/index.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="logo">BookStore</div>
+        <nav>
+            <div class="dropdown"> <a class="drop-btn">Tài khoản ▾</a>
+                <div class="dropdown-menu"> <a href="index.html">Trang chủ</a> <a href="product.html">Sản phẩm</a> <a
+                        href="cart.html">Giỏ hàng</a> <a href="purchased.html">Sản phẩm đã mua</a> <a
+                        href="renting.html">Sách đang thuê</a> <a href="history.html">Lịch sử giao dịch</a> <a
+                        href="login.html">Đăng nhập</a> </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO BANNER -->
+    <section class="hero">
+        <div>
+            <h1>Thế giới Sách & Văn phòng phẩm</h1>
+            <p>Khám phá hàng ngàn đầu sách và sản phẩm VPP uy tín</p>
+        </div>
+    </section>
+
+    <section class="categories">
+        <h2>Danh mục</h2>
+        <div class="category-grid">
+            <!-- Sách bán -->
+            <div class="category-card" onclick="goToCategory('sach')">
+                <img src="assets/anh1.jpg" alt="Books" />
+                <h3>Sách bán</h3>
+            </div>
+
+            <!-- Thuê sách -> cũng mở list sách -->
+            <div class="category-card" onclick="goToCategory('rent')">
+                <img src="assets/anh2.jpg" alt="Rent" />
+                <h3>Thuê sách</h3>
+            </div>
+
+            <!-- Văn phòng phẩm -->
+            <div class="category-card" onclick="goToCategory('vpp')">
+                <img src="assets/giayA4.jpg" alt="VPP" />
+                <h3>Văn phòng phẩm</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED PRODUCTS -->
+    <section class="products">
+        <h2>Sản phẩm nổi bật</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="assets/anh2.jpg" alt="Tư duy nhanh và chậm">
+                <div class="product-info">
+                    <h3>Sách A</h3>
+                    <p>120.000đ</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="assets/anh3.jpg" alt="21 bài học cho thế kỷ 21">
+                <div class="product-info">
+                    <h3>Sách B</h3>
+                    <p>98.000đ</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="assets/anh4.jpg" alt="Lược sử thời gian">
+                <div class="product-info">
+                    <h3>Sách C</h3>
+                    <p>150.000đ</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="assets/butbi.jpg" alt="Bút bi Thiên Long" />
+                <div class="product-info">
+                    <h3>Bút bi Thiên Long</h3>
+                    <p>5.000đ</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="assets/giayA4.jpg" alt="Giấy A4 Double A" />
+                <div class="product-info">
+                    <h3>Giấy A4 Double A</h3>
+                    <p>65.000đ</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2025 BookStore - All Rights Reserved
+    </footer>
+</body>
+
+</html>

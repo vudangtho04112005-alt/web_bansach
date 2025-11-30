@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sách đang thuê - BookStore</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+    <script src="js/api.js" defer></script>
+    
+    <script src="js/index.js" defer></script>
+    
+    <script src="js/renting.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="logo">BookStore</div>
+
+        <nav>
+            <div class="dropdown">
+                <a class="drop-btn">Tài khoản ▾</a>
+                <div class="dropdown-menu">
+                    <a href="index.html">Trang chủ</a>
+                    <a href="product.html">Sản phẩm</a>
+                    <a href="cart.html">Giỏ hàng</a>
+                    <a href="purchased.html">Sản phẩm đã mua</a>
+                    <a href="renting.html">Sách đang thuê</a>
+                    <a href="history.html">Lịch sử giao dịch</a>
+                    <a href="login.html">Đăng nhập</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-container">
+        <h2 class="page-title">Sách đang thuê</h2>
+
+        <div id="rentingList" class="list-box">
+            <p style="text-align: center; padding: 30px; color: #666;">
+                Đang tải dữ liệu...
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        © 2025 BookStore - All Rights Reserved
+    </footer>
+</body>
+</html>
